@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrandoBoom - Изучение языков</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo-container">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <!-- Dog head outline -->
+                        <path d="M8 12C8 8 10 6 14 6C18 6 20 8 20 12C20 16 18 18 14 18C10 18 8 16 8 12Z" stroke="black" stroke-width="2" fill="white"/>
+                        <!-- Snout -->
+        <ellipse cx="14" cy="12" rx="3" ry="2" fill="white" stroke="black" stroke-width="1.5"/>
+        <!-- Nose -->
+        <ellipse cx="16" cy="12" rx="0.8" ry="0.6" fill="black"/>
+        <!-- Mouth -->
+        <path d="M12 14Q14 15 16 14" stroke="black" stroke-width="1.5" fill="none"/>
+        <!-- Ear -->
+        <path d="M10 8Q8 6 10 4" stroke="black" stroke-width="2" fill="none"/>
+        <!-- Neck -->
+        <path d="M12 18L12 22" stroke="black" stroke-width="2"/>
+        <!-- Glasses -->
+        <circle cx="11" cy="11" r="2.5" stroke="black" stroke-width="1.5" fill="white"/>
+        <circle cx="17" cy="11" r="2.5" stroke="black" stroke-width="1.5" fill="white"/>
+        <path d="M13.5 11L14.5 11" stroke="black" stroke-width="1"/>
+        <!-- Hat -->
+        <path d="M6 6C6 4 8 2 12 2C16 2 18 4 18 6C18 8 16 10 12 10C8 10 6 8 6 6Z" fill="black"/>
+        <path d="M8 4C8 3 9 2 10 2C10 1 11 1 12 1C13 1 14 1 15 2C16 2 17 3 17 4" stroke="white" stroke-width="0.5"/>
+        <!-- Bow tie -->
+        <path d="M10 20C10 19 11 18 12 18C13 18 14 19 14 20C14 21 13 22 12 22C11 22 10 21 10 20Z" fill="black"/>
+        <path d="M14 20C14 19 15 18 16 18C17 18 18 19 18 20C18 21 17 22 16 22C15 22 14 21 14 20Z" fill="black"/>
+        <circle cx="14" cy="20" r="0.5" fill="black"/>
+                    </svg>
+                </div>
+                <h1 class="app-name">BrandoBoom</h1>
+            </div>
+            <div class="notification-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z" stroke="#CCCCCC" stroke-width="1.5" fill="none"/>
+                    <path d="M9 9H15M9 13H15" stroke="#CCCCCC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+        </header>
+
+        <!-- Main Page -->
+        <div class="page main-page">
+            <!-- Greeting -->
+            <div class="greeting">
+                <h2>Здравствуйте!</h2>
+            </div>
+
+            <!-- Statistics -->
+            <div class="statistics">
+                <div class="stat-box">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">выучено слов сегодня</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">дневная серия</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">выучено слов всего</div>
+                </div>
+            </div>
+
+            <!-- Continue Learning -->
+            <div class="continue-learning">
+                <h3>Продолжить обучение</h3>
+                <div class="language-buttons">
+                    <button class="language-btn active">
+                        <div class="flag-icon uk-flag"></div>
+                        <span>английский</span>
+                    </button>
+                    <button class="language-btn">
+                        <div class="flag-icon fr-flag"></div>
+                        <span>французский</span>
+                    </button>
+                    <button class="language-btn">
+                        <div class="flag-icon es-flag"></div>
+                        <span>испанский</span>
+                    </button>
+                    <button class="language-btn">
+                        <div class="flag-icon de-flag"></div>
+                        <span>немецкий</span>
+                    </button>
+                    <button class="language-btn">
+                        <div class="flag-icon pl-flag"></div>
+                        <span>польский</span>
+                    </button>
+                </div>
+                
+                <!-- Study Section -->
+                <div class="study-section">
+                    <h4>Изучить новые слова</h4>
+                    <div class="word-card">
+                        <div class="word-info">
+                            <div class="word-english">Hello</div>
+                            <div class="word-russian">Привет</div>
+                            <div class="word-transcription">/həˈloʊ/</div>
+                        </div>
+                        <div class="word-actions">
+                            <button class="btn-learn" data-word="hello">Изучить</button>
+                            <button class="btn-skip" data-word="hello">Пропустить</button>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-info">
+                        <div class="progress-text">Прогресс сегодня: <span class="progress-current">0</span>/<span class="progress-target">10</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <div class="nav-item active" data-page="learn">
+                <div class="nav-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="#007AFF" stroke-width="2" fill="none"/>
+                        <path d="M2 17L12 22L22 17" stroke="#007AFF" stroke-width="2" fill="none"/>
+                        <path d="M2 12L12 17L22 12" stroke="#007AFF" stroke-width="2" fill="none"/>
+                    </svg>
+                </div>
+                <span>Учить</span>
+            </div>
+            <div class="nav-item" data-page="repeat">
+                <div class="nav-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M1 4V10H7" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M23 20V14H17" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M20.49 9A9 9 0 0 0 5.64 5.64L1 10M23 14L18.36 18.36A9 9 0 0 1 3.51 15" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span>Повторение</span>
+            </div>
+            <div class="nav-item" data-page="achievements">
+                <div class="nav-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M6 9H4.5A2.5 2.5 0 0 1 4.5 4H6V9ZM6 9V20A2 2 0 0 0 8 22H16A2 2 0 0 0 18 20V9H6ZM6 9H18M10 11V17M14 11V17" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span>Достижения</span>
+            </div>
+            <div class="nav-item" data-page="subscription">
+                <div class="nav-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L13.09 8.26L20 9L13.09 9.74L12 16L10.91 9.74L4 9L10.91 8.26L12 2Z" stroke="#CCCCCC" stroke-width="2" fill="none"/>
+                    </svg>
+                </div>
+                <span>Подписка</span>
+            </div>
+            <div class="nav-item" data-page="profile">
+                <div class="nav-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="8" r="5" stroke="#CCCCCC" stroke-width="2" fill="none"/>
+                        <path d="M20 21C20 16.5817 16.4183 13 12 13C7.58172 13 4 16.5817 4 21" stroke="#CCCCCC" stroke-width="2" fill="none"/>
+                    </svg>
+                </div>
+                <span>Профиль</span>
+            </div>
+        </nav>
+        
+        <!-- Subscription Page -->
+        <div class="page subscription-page">
+            <div class="subscription-header">
+                <div class="subscription-dog">
+                    <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+                        <!-- Dog head outline -->
+                        <path d="M30 36C30 24 40 18 42 18C54 18 60 24 60 36C60 48 54 54 42 54C30 54 30 48 30 36Z" stroke="black" stroke-width="6" fill="white"/>
+                        <!-- Snout -->
+                        <ellipse cx="42" cy="36" rx="9" ry="6" fill="white" stroke="black" stroke-width="4.5"/>
+                        <!-- Nose -->
+                        <ellipse cx="48" cy="36" rx="2.4" ry="1.8" fill="black"/>
+                        <!-- Mouth -->
+                        <path d="M36 42Q42 45 48 42" stroke="black" stroke-width="4.5" fill="none"/>
+                        <!-- Ear -->
+                        <path d="M30 24Q24 18 30 12" stroke="black" stroke-width="6" fill="none"/>
+                        <!-- Neck -->
+                        <path d="M36 54L36 66" stroke="black" stroke-width="6"/>
+                        <!-- Glasses -->
+                        <circle cx="33" cy="33" r="7.5" stroke="black" stroke-width="4.5" fill="white"/>
+                        <circle cx="51" cy="33" r="7.5" stroke="black" stroke-width="4.5" fill="white"/>
+                        <path d="M40.5 33L43.5 33" stroke="black" stroke-width="3"/>
+                        <!-- Hat -->
+                        <path d="M18 18C18 12 24 6 36 6C48 6 54 12 54 18C54 24 48 30 36 30C24 30 18 24 18 18Z" fill="black"/>
+                        <path d="M24 12C24 9 27 6 30 6C30 3 33 3 36 3C39 3 42 3 45 6C48 6 51 9 51 12" stroke="white" stroke-width="1.5"/>
+                        <!-- Bow tie -->
+                        <path d="M30 60C30 57 33 54 36 54C39 54 42 57 42 60C42 63 39 66 36 66C33 66 30 63 30 60Z" fill="black"/>
+                        <path d="M42 60C42 57 45 54 48 54C51 54 54 57 54 60C54 63 51 66 48 66C45 66 42 63 42 60Z" fill="black"/>
+                        <circle cx="42" cy="60" r="1.5" fill="black"/>
+                    </svg>
+                </div>
+                <div class="subscription-speech">
+                    <p>Выберите свой идеальный план!</p>
+                </div>
+            </div>
+            
+            <div class="subscription-plans">
+                <div class="plan-card">
+                    <div class="plan-dog">
+                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                            <!-- Dog with raised paw -->
+                            <path d="M20 24C20 16 24 12 28 12C36 12 40 16 40 24C40 32 36 36 28 36C20 36 20 32 20 24Z" stroke="black" stroke-width="4" fill="white"/>
+                            <ellipse cx="28" cy="24" rx="6" ry="4" fill="white" stroke="black" stroke-width="3"/>
+                            <ellipse cx="32" cy="24" rx="1.6" ry="1.2" fill="black"/>
+                            <path d="M24 28Q28 30 32 28" stroke="black" stroke-width="3" fill="none"/>
+                            <path d="M20 16Q16 12 20 8" stroke="black" stroke-width="4" fill="none"/>
+                            <path d="M24 36L24 44" stroke="black" stroke-width="4"/>
+                            <circle cx="22" cy="22" r="5" stroke="black" stroke-width="3" fill="white"/>
+                            <circle cx="34" cy="22" r="5" stroke="black" stroke-width="3" fill="white"/>
+                            <path d="M27 22L29 22" stroke="black" stroke-width="2"/>
+                            <path d="M12 12C12 8 16 4 24 4C32 4 36 8 36 12C36 16 32 20 24 20C16 20 12 16 12 12Z" fill="black"/>
+                            <path d="M16 8C16 6 18 4 20 4C20 2 22 2 24 2C26 2 28 2 30 4C32 4 34 6 34 8" stroke="white" stroke-width="1"/>
+                            <path d="M20 40C20 38 22 36 24 36C26 36 28 38 28 40C28 42 26 44 24 44C22 44 20 42 20 40Z" fill="black"/>
+                            <path d="M28 40C28 38 30 36 32 36C34 36 36 38 36 40C36 42 34 44 32 44C30 44 28 42 28 40Z" fill="black"/>
+                            <circle cx="28" cy="40" r="1" fill="black"/>
+                            <!-- Raised paw -->
+                            <path d="M44 32L48 28L52 32" stroke="black" stroke-width="3" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3>Базовый</h3>
+                    <div class="plan-price">Бесплатно</div>
+                    <ul class="plan-features">
+                        <li>Доступ к урокам</li>
+                        <li>Повторение слов</li>
+                    </ul>
+                    <button class="plan-btn">Подписаться</button>
+                </div>
+                
+                <div class="plan-card">
+                    <div class="plan-dog">
+                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                            <!-- Dog with thumbs up -->
+                            <path d="M20 24C20 16 24 12 28 12C36 12 40 16 40 24C40 32 36 36 28 36C20 36 20 32 20 24Z" stroke="black" stroke-width="4" fill="white"/>
+                            <ellipse cx="28" cy="24" rx="6" ry="4" fill="white" stroke="black" stroke-width="3"/>
+                            <ellipse cx="32" cy="24" rx="1.6" ry="1.2" fill="black"/>
+                            <path d="M24 28Q28 30 32 28" stroke="black" stroke-width="3" fill="none"/>
+                            <path d="M20 16Q16 12 20 8" stroke="black" stroke-width="4" fill="none"/>
+                            <path d="M24 36L24 44" stroke="black" stroke-width="4"/>
+                            <circle cx="22" cy="22" r="5" stroke="black" stroke-width="3" fill="white"/>
+                            <circle cx="34" cy="22" r="5" stroke="black" stroke-width="3" fill="white"/>
+                            <path d="M27 22L29 22" stroke="black" stroke-width="2"/>
+                            <path d="M12 12C12 8 16 4 24 4C32 4 36 8 36 12C36 16 32 20 24 20C16 20 12 16 12 12Z" fill="black"/>
+                            <path d="M16 8C16 6 18 4 20 4C20 2 22 2 24 2C26 2 28 2 30 4C32 4 34 6 34 8" stroke="white" stroke-width="1"/>
+                            <path d="M20 40C20 38 22 36 24 36C26 36 28 38 28 40C28 42 26 44 24 44C22 44 20 42 20 40Z" fill="black"/>
+                            <path d="M28 40C28 38 30 36 32 36C34 36 36 38 36 40C36 42 34 44 32 44C30 44 28 42 28 40Z" fill="black"/>
+                            <circle cx="28" cy="40" r="1" fill="black"/>
+                            <!-- Thumbs up -->
+                            <path d="M44 28L48 24L52 28L48 32Z" fill="black"/>
+                        </svg>
+                    </div>
+                    <h3>Профессиональный</h3>
+                    <div class="plan-price">500 ₽ / месяц</div>
+                    <ul class="plan-features">
+                        <li>Доступ к урокам</li>
+                        <li>Повторение слов</li>
+                        <li>Продвинутые упражнения</li>
+                    </ul>
+                    <button class="plan-btn">Подписаться</button>
+                </div>
+                
+                <div class="plan-card">
+                    <div class="plan-dog">
+                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                            <!-- Dog standing normally -->
+                            <path d="M20 24C20 16 24 12 28 12C36 12 40 16 40 24C40 32 36 36 28 36C20 36 20 32 20 24Z" stroke="black" stroke-width="4" fill="white"/>
+                            <ellipse cx="28" cy="24" rx="6" ry="4" fill="white" stroke="black" stroke-width="3"/>
+                            <ellipse cx="32" cy="24" rx="1.6" ry="1.2" fill="black"/>
+                            <path d="M24 28Q28 30 32 28" stroke="black" stroke-width="3" fill="none"/>
+                            <path d="M20 16Q16 12 20 8" stroke="black" stroke-width="4" fill="none"/>
+                            <path d="M24 36L24 44" stroke="black" stroke-width="4"/>
+                            <circle cx="22" cy="22" r="5" stroke="black" stroke-width="3" fill="white"/>
+                            <circle cx="34" cy="22" r="5" stroke="black" stroke-width="3" fill="white"/>
+                            <path d="M27 22L29 22" stroke="black" stroke-width="2"/>
+                            <path d="M12 12C12 8 16 4 24 4C32 4 36 8 36 12C36 16 32 20 24 20C16 20 12 16 12 12Z" fill="black"/>
+                            <path d="M16 8C16 6 18 4 20 4C20 2 22 2 24 2C26 2 28 2 30 4C32 4 34 6 34 8" stroke="white" stroke-width="1"/>
+                            <path d="M20 40C20 38 22 36 24 36C26 36 28 38 28 40C28 42 26 44 24 44C22 44 20 42 20 40Z" fill="black"/>
+                            <path d="M28 40C28 38 30 36 32 36C34 36 36 38 36 40C36 42 34 44 32 44C30 44 28 42 28 40Z" fill="black"/>
+                            <circle cx="28" cy="40" r="1" fill="black"/>
+                        </svg>
+                    </div>
+                    <h3>Премиум</h3>
+                    <div class="plan-price">1000 ₽ / месяц</div>
+                    <ul class="plan-features">
+                        <li>Доступ к урокам</li>
+                        <li>Повторение слов</li>
+                        <li>Продвинутые упражнения</li>
+                        <li>Индивидуальные настройки</li>
+                    </ul>
+                    <button class="plan-btn">Подписаться</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Repeat Page -->
+        <div class="page repeat-page">
+            <div class="repeat-header">
+                <h2>Повторение слов</h2>
+                <p>Закрепите изученный материал</p>
+            </div>
+            
+            <div class="repeat-stats">
+                <div class="repeat-stat">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">Слов для повторения</div>
+                </div>
+                <div class="repeat-stat">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">Повторено сегодня</div>
+                </div>
+            </div>
+            
+            <div class="repeat-modes">
+                <div class="mode-card">
+                    <div class="mode-icon">🔄</div>
+                    <h3>Обычное повторение</h3>
+                    <p>Повторяйте слова в случайном порядке</p>
+                    <button class="mode-btn" data-mode="normal">Начать</button>
+                </div>
+                
+                <div class="mode-card">
+                    <div class="mode-icon">⚡</div>
+                    <h3>Быстрое повторение</h3>
+                    <p>Повторяйте слова в быстром темпе</p>
+                    <button class="mode-btn" data-mode="fast">Начать</button>
+                </div>
+                
+                <div class="mode-card">
+                    <div class="mode-icon">🎯</div>
+                    <h3>Повторение ошибок</h3>
+                    <p>Повторяйте только слова с ошибками</p>
+                    <button class="mode-btn" data-mode="errors">Начать</button>
+                </div>
+            </div>
+            
+            <div class="repeat-session" style="display: none;">
+                <div class="session-header">
+                    <h3>Повторение</h3>
+                    <div class="session-progress">
+                        <span class="current-word">1</span> / <span class="total-words">10</span>
+                    </div>
+                </div>
+                
+                <div class="word-card-review">
+                    <div class="word-english">Hello</div>
+                    <div class="word-transcription">/həˈloʊ/</div>
+                    <div class="word-russian hidden">Привет</div>
+                </div>
+                
+                <div class="review-actions">
+                    <button class="btn-show-answer">Показать перевод</button>
+                    <button class="btn-remembered" style="display: none;">Помню</button>
+                    <button class="btn-forgot" style="display: none;">Забыл</button>
+                </div>
+                
+                <div class="session-results" style="display: none;">
+                    <h4>Результаты повторения</h4>
+                    <div class="results-stats">
+                        <div class="result-stat">
+                            <span class="stat-label">Помнил:</span>
+                            <span class="stat-value remembered-count">0</span>
+                        </div>
+                        <div class="result-stat">
+                            <span class="stat-label">Забыл:</span>
+                            <span class="stat-value forgot-count">0</span>
+                        </div>
+                    </div>
+                    <button class="btn-finish-session">Завершить</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Achievements Page -->
+        <div class="page achievements-page">
+            <div class="achievements-header">
+                <h2>Достижения</h2>
+                <p>Отслеживайте свой прогресс</p>
+            </div>
+            
+            <div class="achievements-overview">
+                <div class="overview-card">
+                    <div class="overview-icon">🏆</div>
+                    <div class="overview-content">
+                        <div class="overview-number">0</div>
+                        <div class="overview-label">Получено достижений</div>
+                    </div>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">⭐</div>
+                    <div class="overview-content">
+                        <div class="overview-number">0</div>
+                        <div class="overview-label">Общий рейтинг</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="achievements-list">
+                <div class="achievement-category">
+                    <h3>Изучение слов</h3>
+                    <!-- Достижения будут добавляться динамически -->
+                </div>
+                
+                <div class="achievement-category">
+                    <h3>Ежедневная активность</h3>
+                    <!-- Достижения будут добавляться динамически -->
+                </div>
+                
+                <div class="achievement-category">
+                    <h3>Повторение</h3>
+                    <!-- Достижения будут добавляться динамически -->
+                </div>
+                
+                <div class="achievement-category">
+                    <h3>Дневные цели</h3>
+                    <!-- Достижения будут добавляться динамически -->
+                </div>
+                
+                <div class="achievement-category">
+                    <h3>Языковые достижения</h3>
+                    <!-- Достижения будут добавляться динамически -->
+                </div>
+            </div>
+        </div>
+        
+        <!-- Profile Page (Hidden by default) -->
+        <div class="page profile-page">
+            <div class="profile-header">
+                <div class="profile-avatar">
+                    <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                        <circle cx="32" cy="32" r="32" fill="#F0F0F0"/>
+                        <circle cx="32" cy="24" r="12" fill="#CCCCCC"/>
+                        <path d="M8 56C8 44.9543 16.9543 36 28 36H36C47.0457 36 56 44.9543 56 56" fill="#CCCCCC"/>
+                    </svg>
+                </div>
+                <h2 class="profile-name">Пользователь</h2>
+                <p class="profile-level">Начинающий</p>
+            </div>
+            
+            <div class="profile-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">📚</div>
+                    <div class="stat-content">
+                        <div class="stat-value">0</div>
+                        <div class="stat-label">Всего изучено</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🔥</div>
+                    <div class="stat-content">
+                        <div class="stat-value">0</div>
+                        <div class="stat-label">Дней подряд</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-content">
+                        <div class="stat-value">0</div>
+                        <div class="stat-label">Достижений</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="profile-sections">
+                <div class="section-card">
+                    <h3>Настройки</h3>
+                    <div class="setting-item">
+                        <span>Уведомления</span>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <span>Звуки</span>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <span>Темная тема</span>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="section-card">
+                    <h3>Информация</h3>
+                    <div class="info-item">
+                        <span>Дата регистрации</span>
+                        <span class="info-value">Сегодня</span>
+                    </div>
+                    <div class="info-item">
+                        <span>Любимый язык</span>
+                        <span class="info-value">Английский</span>
+                    </div>
+                    <div class="info-item">
+                        <span>Версия приложения</span>
+                        <span class="info-value">1.0.0</span>
+                    </div>
+                </div>
+                
+                <div class="section-card">
+                    <h3>Действия</h3>
+                    <button class="action-btn" onclick="wordSystem.exportProgress()">
+                        📤 Экспортировать прогресс
+                    </button>
+                    <button class="action-btn" onclick="wordSystem.clearData()">
+                        🗑️ Очистить данные
+                    </button>
+                    <button class="action-btn" onclick="wordSystem.clearAchievements()">
+                        🏆 Сбросить достижения
+                    </button>
+                    <button class="action-btn" onclick="wordSystem.resetAllProgress()">
+                        🔄 Полный сброс
+                    </button>
+                    <button class="action-btn" onclick="wordSystem.forceShowAchievements()">
+                        🎯 Принудительно показать достижения
+                    </button>
+                    <button class="action-btn" onclick="wordSystem.aboutApp()">
+                        ℹ️ О приложении
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
